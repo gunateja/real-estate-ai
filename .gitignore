@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.joblib
+*.pkl
+data/*.json
+cache/
+logs/
+ml_models/
+node_modules/
+.next/
+*.log
+.DS_Store
+raw_data/
